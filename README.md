@@ -108,10 +108,29 @@ print(response)
 ```
 # OUTPUT
 
-Simple Chain Output
+# Simple Chain Output
 
-Complex Chain Output
+Input:
 
+Topic : Cats
+
+Style : Funny
+
+Output:
+
+Why did the cat sit on the computer?
+
+Because it wanted to keep an eye on the mouse!
+
+# Complex Chain Output
+
+Input:
+
+Question: Where did Harrison work?
+
+Output:
+
+Harrison worked at Kensho.
 # RESULT
 
 The LangChain Expression Language (LCEL) expressions were successfully implemented using Prompt Template, Chat Model, and Output Parser. Both the Simple Chain and Complex Chain executed successfully, demonstrating prompt-based response generation and retrieval-based question answering.
